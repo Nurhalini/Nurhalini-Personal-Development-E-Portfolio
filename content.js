@@ -49,7 +49,7 @@ My deepest and sincerest gratitude to 𝐓𝐬. 𝐍𝐨𝐫 𝐅𝐚𝐢𝐳 �
 		"assets/NewsletterPage1.jpg",
 		"assets/NewsletterPage2.jpg",
 	  ],
-      link: "",
+      link: "https://drive.google.com/drive/folders/1a10lTLIUjKTO8J88slMt2ETL-hexTgBA?usp=sharing",
     }, 
 	
     //PC Assembly
