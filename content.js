@@ -26,8 +26,29 @@ const portfolio ={
       title: "Future Career for CS/IT Graduates",
       subject: "Technology and Information System",
       date: "2026-12-09",
-      body: `In Progress`,
-      photos: [],
+      body: `𝐓𝐡𝐞 𝐅𝐮𝐭𝐮𝐫𝐞 𝐖𝐢𝐥𝐥 𝐍𝐨𝐭 𝐖𝐚𝐢𝐭 𝐅𝐨𝐫 𝐔𝐬 ⏳
+	  
+𝐖𝐡𝐚𝐭 𝐝𝐨𝐞𝐬 𝐢𝐭 𝐭𝐚𝐤𝐞 𝐭𝐨 𝐛𝐞𝐜𝐨𝐦𝐞 𝐚𝐧 𝐈𝐓 𝐩𝐫𝐨𝐟𝐞𝐬𝐬𝐢𝐨𝐧𝐚𝐥 𝐰𝐡𝐞𝐧 𝐭𝐡𝐞 𝐭𝐞𝐜𝐡𝐧𝐨𝐥𝐨𝐠𝐲 𝐨𝐟 𝐨𝐮𝐫 𝐰𝐨𝐫𝐥𝐝 𝐞𝐯𝐨𝐥𝐯𝐞𝐬 𝐟𝐚𝐬𝐭𝐞𝐫 𝐚𝐧𝐝 𝐟𝐚𝐬𝐭𝐞𝐫?
+
+On 𝟗 𝐃𝐞𝐜𝐞𝐦𝐛𝐞𝐫 𝟐𝟎𝟐𝟔, I was given a wonderful opportunity to attend my second industrial talk from my course, 𝐓𝐞𝐜𝐡𝐧𝐨𝐥𝐨𝐠𝐲 𝐚𝐧𝐝 𝐈𝐧𝐟𝐨𝐫𝐦𝐚𝐭𝐢𝐨𝐧 𝐒𝐲𝐬𝐭𝐞𝐦 (𝐒𝐄𝐂𝐏𝟏𝟓𝟏𝟑), called "𝐅𝐮𝐭𝐮𝐫𝐞 𝐂𝐚𝐫𝐞𝐞𝐫 𝐟𝐨𝐫 𝐂𝐒/𝐈𝐓 𝐆𝐫𝐚𝐝𝐮𝐚𝐭𝐞𝐬", delivered by T𝐬. 𝐍𝐨𝐫 𝐅𝐚𝐢𝐳 𝐁𝐢𝐧 𝐌𝐮𝐡𝐚𝐦𝐦𝐚𝐝 𝐍𝐨𝐨𝐫, Managing Director of Bintara Solutions Sdn Bhd. and an UTM alumni.
+
+This virtual session offered me a lot of valuable perspectives and insights of the evolving tech job market, artificial intelligence (AI), the expectations of an employer as well as the entrepreneurial and industrial opportunities for future CS/IT graduates. Looking back, I had managed to learn that:
+
+⚙️𝐁𝐮𝐢𝐥𝐝 𝐚 𝐜𝐚𝐫𝐞𝐞𝐫 𝐩𝐨𝐫𝐭𝐟𝐨𝐥𝐢𝐨 𝐰𝐢𝐭𝐡 𝐩𝐮𝐫𝐩𝐨𝐬𝐞
+Every university assignment, individual project, internship experience and event is an opportunity to demonstrate our capabilities and professional development growth. This encourages me to participate in any future skill-building events to sharpen my abilities that I could showcase for my future employers.
+⚙️ 𝐓𝐞𝐜𝐡𝐧𝐢𝐜𝐚𝐥 𝐬𝐤𝐢𝐥𝐥𝐬 𝐚𝐫𝐞 𝐨𝐧𝐥𝐲 𝐩𝐚𝐫𝐭 𝐨𝐟 𝐭𝐡𝐞 𝐣𝐨𝐮𝐫𝐧𝐞𝐲
+A successful and professional career development does not rely on only the expertise of technical skills. A mastery in communication, leadership and collaboration are valuable into contributing to the success of the career development
+⚙️𝐀𝐝𝐚𝐩𝐭𝐚𝐛𝐢𝐥𝐢𝐭𝐲 𝐢𝐬 𝐚 𝐧𝐞𝐜𝐞𝐬𝐬𝐢𝐭𝐲 𝐟𝐨𝐫 𝐚 𝐜𝐚𝐫𝐞𝐞𝐫 𝐚𝐝𝐯𝐚𝐧𝐭𝐚𝐠𝐞. 
+In a world where the Artificial Intelligence defines and continues to evolve the technological landscape rapidly, it is necessary for one to pursue continuous learning and critical thinking into understanding the rapid evolution of the AI and it's essential tools.
+
+Based on my previous experience as an ICT intern, this session had encouraged me to look beyond the functionality of the software system I had previously developed and consider it's impacts on the users. I still have a lot of things to discover, learn and experience, therefore every opportunity to engage with technical industry professionals have brought me one step closer to understand on what kind of technical professional I aspire to become.
+
+My deepest and sincerest gratitude to 𝐓𝐬. 𝐍𝐨𝐫 𝐅𝐚𝐢𝐳 𝐁𝐢𝐧 𝐌𝐮𝐡𝐚𝐦𝐦𝐚𝐝 𝐍𝐨𝐨𝐫 for sharing his industry experience and make the learning opportunity possible and insightful.`,
+      photos: [
+		"assets/Assignment4.jpg",
+		"assets/NewsletterPage1.jpg",
+		"assets/NewsletterPage2.jpg",
+	  ],
       link: "",
     }, 
 	
